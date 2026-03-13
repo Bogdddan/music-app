@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/empatHW1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/goit-js-hw-10" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/node-project" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/node-react-simple-chat" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/quiz-app" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/react-course" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/reenbit-camp" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/reenbitTestCamp" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/site-for-resturant" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/test-softryzen" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/testflutter" vcs="Git" />
+  </component>
+</project>
